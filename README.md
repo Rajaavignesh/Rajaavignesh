@@ -24,7 +24,7 @@ Building scalable, maintainable, and high-performance applications with modern t
 
 ### Backend Development
 
-![Backend](https://skillicons.dev/icons?i=nodejs,fastify)
+![Backend](https://skillicons.dev/icons?i=nodejs,expressjs,fastify)
 
 - RESTful API Development
 - CRUD Operations
