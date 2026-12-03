@@ -85,7 +85,7 @@ My portfolio focuses on building practical applications that demonstrate:
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/raja-vignesh-m)
+[![LinkedIn](www.linkedin.com/in/raja-vignesh-m)
 
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajavignesh.dev@gmail.com)
 
